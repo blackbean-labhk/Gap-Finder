@@ -1,0 +1,5 @@
+{
+  "name": "Keyword Gap Finder",
+  "description": "An intelligent tool that leverages Gemini with Google Search grounding to discover question-based keywords for topics that lack clear solutions online, helping content creators and researchers find content gaps.",
+  "requestFramePermissions": []
+}
